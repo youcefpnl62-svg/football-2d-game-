@@ -1,0 +1,6 @@
+{
+  "appId": "com.youcef.football2d",
+  "appName": "كرة القدم 2D",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
